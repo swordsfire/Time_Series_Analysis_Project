@@ -1,2 +1,3 @@
-# Time_Series_Analysis_Project
-The Project Highlights time series analysis upon GBP/USD data.
+This project focuses on time series analysis of GBP/USD exchange rate data. It covers classical and STL decomposition of raw time series data, along with stationarity tests such as ADF and KPSS. It also explores techniques for transforming non-stationary time series into stationary ones.
+The project further includes the identification of white noise and random walk processes, as well as time series forecasting models such as AR, MA, ARMA, and ARIMA. Additionally, it covers various smoothing techniques, including Moving Averages and their different types, along with ACF and PACF plots and the differences between them.
+Finally, the project evaluates model performance using various evaluation metrics, including MAE, MSE, RMSE, MAPE, AIC, and BIC.
